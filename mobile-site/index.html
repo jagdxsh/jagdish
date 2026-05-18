@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>My jQuery Mobile Website</title>
+
+    <!-- Mobile Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery Mobile CSS -->
+    <link rel="stylesheet"
+          href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <!-- jQuery Mobile -->
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+<body>
+
+<!-- ================= HOME PAGE ================= -->
+
+<div data-role="page" id="home">
+
+    <!-- Header -->
+    <div data-role="header" data-position="fixed">
+        <h1>My Mobile Site</h1>
+
+        <!-- Navbar -->
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home" class="ui-btn-active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div role="main" class="ui-content">
+
+        <h2>Welcome</h2>
+
+        <p>
+            This is a simple mobile-friendly website built using
+            jQuery Mobile.
+        </p>
+
+        <!-- List View -->
+        <ul data-role="listview" data-inset="true">
+            <li>Responsive Design</li>
+            <li>Touch Friendly</li>
+            <li>Easy Navigation</li>
+        </ul>
+
+        <!-- Button -->
+        <a href="#about"
+           class="ui-btn ui-btn-b ui-corner-all">
+           Learn More
+        </a>
+
+    </div>
+
+    <!-- Footer -->
+    <div data-role="footer" data-position="fixed">
+        <h4>© 2026 My Mobile Website</h4>
+    </div>
+
+</div>
+
+<!-- ================= ABOUT PAGE ================= -->
+
+<div data-role="page" id="about">
+
+    <div data-role="header" data-position="fixed">
+        <h1>About Us</h1>
+
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about" class="ui-btn-active">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <h2>Who We Are</h2>
+
+        <p>
+            We create simple and mobile-friendly web applications.
+        </p>
+
+        <img src="https://via.placeholder.com/300x150"
+             alt="Mobile Website"
+             style="width:100%; border-radius:10px;">
+
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+        <h4>About Footer</h4>
+    </div>
+
+</div>
+
+<!-- ================= CONTACT PAGE ================= -->
+
+<div data-role="page" id="contact">
+
+    <div data-role="header" data-position="fixed">
+        <h1>Contact</h1>
+
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="ui-btn-active">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <form>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="message">Message:</label>
+            <textarea id="message"></textarea>
+
+            <button class="ui-btn ui-btn-b">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+    <div data-role="footer" data-position="fixed">
+        <h4>Contact Footer</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

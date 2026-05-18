@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #0078ff;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    line-height: 1.6;
+}
+
+.ui-content {
+    padding: 20px;
+}
+
+img {
+    margin-top: 15px;
+}
+
+.ui-footer h4 {
+    margin: 10px 0;
+}
